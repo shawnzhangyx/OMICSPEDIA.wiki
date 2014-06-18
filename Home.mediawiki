@@ -1,5 +1,7 @@
 Welcome to the Need-A-Catchy-Name wiki!
 
+***
+
 * Innitiative:  for beginners to learn the standard analysis work-flow for a certain task; for intermediate level bioinformatician to share their simple scripts, their newly-developed software; for users to communicate the challenges they've had in their work; inspire researchers by sharing related analysis methods. 
 
 - Why not simply learn in other ways: 
