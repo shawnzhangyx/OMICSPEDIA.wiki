@@ -8,8 +8,8 @@ wiki:
 	* wiki entries can have a tree structure
 	* Version control is important. Need to find a good DIFF algorithm and display. (google-diff-match-patch?)
 	* allow a maximum number of edits for each user every 24-hrs.
-	* will show the contributions from users just like in github.
-	* Allow comments/suggestions on wiki; and if comments are addressed, will be closed by moderators.
+	* will show the contributions from users just like in github. (+/- number of lines)
+	* Allow comments (suggestions, content request) on wiki; and if comments are addressed, will be closed by moderators.
 
 
 	* should come up with a method to measure the completeness of the wiki page; differentiate the well-developed and poorly-developed wiki page so that it is transparent to readers. Reader could ask specific questions to put in the wiki. Invite interested users to contribute to pooly-developed wiki. How to measure completeness?
