@@ -3,36 +3,35 @@ site navigation: could have a sitemap that displays the core frameworks, explain
 +--------------+
 Core framework:
 
-wiki:
+## wiki:
 
-	* wiki entries can have a tree structure
-	* Version control is important. Need to find a good DIFF algorithm and display. (google-diff-match-patch?)
-	* allow a maximum number of edits for each user every 24-hrs.
-	* will show the contributions from users just like in github. (+/- number of lines)
-	* Allow comments (suggestions, content request) on wiki; and if comments are addressed, will be closed by moderators.
+### wiki text: 
+* Version control is important. Need to find a good DIFF algorithm and display. (google-diff-match-patch?)
+* Use markdown right now. Should be able to support more markups, for example: 
+  * equations.
+  * scholarly citation. 
+  * think of more broad things that markdown may not cover. 
 
+### function:
+* wiki entries can have a tree structure
+* allow a maximum number of edits for each user every 24-hrs.
+* will show the contributions from users just like in github. (+/- number of lines)
+* Allow comments (suggestions, content request) on wiki; and if comments are addressed, will be closed by moderators.
+* should come up with a method to measure the completeness of the wiki page; differentiate the well-developed and poorly-developed wiki page so that it is transparent to readers. Reader could ask specific questions to put in the wiki. Invite interested users to contribute to pooly-developed wiki. How to measure completeness?
+  * Reader's vote?
+  * Automatic detection: number of citations/per sentence;
+* who is allowed a edit the wiki?
+  * everyone?
+  * experienced users?
+  * users that registered with a public identity?
+* How citations should work in wiki?
+  * Should avoid bias in citing certain material
+  * Cite earliest mention?
+  * avoid citing too many review paper?
+  * Areas in debate should present supporting citation of both.
 
-	* should come up with a method to measure the completeness of the wiki page; differentiate the well-developed and poorly-developed wiki page so that it is transparent to readers. Reader could ask specific questions to put in the wiki. Invite interested users to contribute to pooly-developed wiki. How to measure completeness?
-
-		* Reader's vote?
-		* Automatic detection: number of citations/per sentence;
-
-	* who is allowed a edit the wiki?
-
-		* everyone?
-		* experienced users?
-		* users that registered with a public identity?
-
-	* How citations should work in wiki?
-
-		* Should avoid bias in citing certain material
-		* Cite earliest mention?
-		* avoid citing too many review paper?
-		* Areas in debate should present supporting citation of both.
-
-	* miscellaneous:
-
-		* has a part that introduce the public data repositories.
+### miscellaneous:
+* has a part that introduce the public data repositories.
 
 
 Q&D&A&R (Questions; Discussion; Answer; Recommendation):
