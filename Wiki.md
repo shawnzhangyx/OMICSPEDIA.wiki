@@ -43,9 +43,9 @@ Invite interested/experienced users to contribute to pooly-developed wiki.
 * If a revision changes a fair amount of content in the wiki (especially deleting >1000 characters), the revision will be held "pending", instead of being automatically "approved". 
 ## permissions:
 * wiki pages will have three status
-  *Open: Every registered user is allowed to edit the wiki. [Do we want anonymous user to edit?]
-  *Semi-protected: Only registered user beyond a certain reputation could edit. 
-  *Protected: Only moderator and designated user could edit the wiki. 
+  * Open: Every registered user is allowed to edit the wiki. [Do we want anonymous user to edit?]
+  * Semi-protected: Only registered user beyond a certain reputation could edit. 
+  * Protected: Only moderator and designated user could edit the wiki. 
 * Allow a maximum number of edits for each user every 24-hrs.
 * If a user/IP is found to jeopardize the wiki content, the user/IP will be warned/disabled/blocked.
 
