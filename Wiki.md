@@ -1,7 +1,7 @@
 ## wiki text: 
 ### Version control:
 Save version history of each revision. 
-currently using _google-diff-match-patch_ to find the difference between revisions.
+currently using "_google-diff-match-patch_" to find the difference between revisions.
 ### Markups: 
 Use markdown right now. Currently supported features:  
 * wikilinks (links to wikiwords)
