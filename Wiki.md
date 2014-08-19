@@ -1,5 +1,5 @@
-This page is about the wiki site. Bolded texts are things to work on. 
-We're expecting to have the __following__ tabs on wiki page: 
+This page is about the wiki site. __Bolded texts are things to work on.__ 
+We're expecting to have the following tabs on wiki page: 
 1. main text
 2. comments
 3. history
@@ -12,14 +12,15 @@ Use markdown right now. Currently supported features:
 * table of contents
 
 Expecting to add support for: 
-* ** equations.**
-* ** Edit and collapse sections. **
-* ** tables. **
-* ** images. **
+* __equations.__
+* __Edit and collapse sections.__
+* __tables.__
+* __images.__
 
-**Need to work on creating wiki-specific fonts and styles. **
+__Need to work on creating wiki-specific fonts and styles.__
 
-## comments:
+## comments: 
+__This entire section is missing.__
 This contains evaluations of the wiki content and user comments.
 * Show basic stats about the wiki page: (1) # of links from and to this page (2) total # of words (3) # of references (4) # of edits (total/month/year) (5) More...
 * Newly created page start with some issues. (e.g. expand short articles, add references..)  
@@ -38,21 +39,23 @@ Invite interested/experienced users to contribute to pooly-developed wiki.
 ## Page history and contribution:
 * Save version history of each revision. 
 * currently using "_google-diff-match-patch_" to find the difference between revisions.
-* will show the contributions from users just like in github. (+/- number of lines)
-* If a revision changes a fair amount 
+* __will show the contributions from users just like in github. (+/- number of lines)__
+* If a revision changes a fair amount of content in the wiki (especially deleting >1000 characters), the revision will be held "pending", instead of being automatically "approved". 
 ## permissions:
 * wiki pages will have three status
   *Open: Every registered user is allowed to edit the wiki. [Do we want anonymous user to edit?]
   *Semi-protected: Only registered user beyond a certain reputation could edit. 
   *Protected: Only moderator and designated user could edit the wiki. 
 * Allow a maximum number of edits for each user every 24-hrs.
-* If a user changes a fair amount of content in the wiki (especially deleting >1000 characters), the revision will be held "pending", instead of being automatically "approved". 
+* If a user/IP is found to jeopardize the wiki content, the user/IP will be warned/disabled/blocked.
+
 
 ## miscellaneous:
 
 * How citations should work in wiki?
-  * Should avoid bias in citing certain material
-  * Areas in debate should present supporting citation of both.
-  * Cite earliest mention?
+  * Should avoid preference in citing scholarly material
+    * Cite earliest mention?
   * avoid citing too many review paper?
+  * Areas in debate should present supporting citation of both.
+
 * has a part that introduce the public data repositories.
