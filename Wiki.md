@@ -1,5 +1,5 @@
 This page is about the wiki site. Bolded texts are things to work on. 
-We're expecting to have the *following* tabs on wiki page: 
+We're expecting to have the __following__ tabs on wiki page: 
 1. main text
 2. comments
 3. history
