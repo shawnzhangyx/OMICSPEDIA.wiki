@@ -7,6 +7,7 @@ Use markdown right now. Currently supported features:
 * wikilinks (links to wikiwords)
 * citations
 * table of contents
+
 Expecting to add support for: 
 * ** equations.**
 * ** Edit and collapse sections. **
