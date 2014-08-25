@@ -17,4 +17,4 @@ for beginners to learn the standard analysis work-flow for a certain task; for i
 1. A well-maintained wiki can worth a dozen review paper. It will provide the most current knowledge in the field, especially useful for young and quickly-developing fields such as bioinformatics. Internet has entirely changed the way knowledge is communicated, we should take advantage of this and share and communicate our findings efficiently, not sticking to the old way of simply aiming at publishing a "well-refined-hypothesis-driven" paper. 
 2. Tools and script repository: help you make the decision to choose which tool to analyze your data; save your time in writing the code that perform certain common tasks. 
 
-## [[Website Structure]]
+## Go to [[Website Structure]]
