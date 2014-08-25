@@ -1,5 +1,5 @@
-### OMICSPEDIA demo: http://stormy-sea-6760.herokuapp.com/
-### OMICSPEDIA TO-DO-LIST: https://trello.com/b/PQKRldZP/omicspedia-to-do-list
+##### OMICSPEDIA demo: http://stormy-sea-6760.herokuapp.com/
+##### OMICSPEDIA TO-DO-LIST: https://trello.com/b/PQKRldZP/omicspedia-to-do-list
 
 ## Main page (Entrance to the website):
   We are still thinking about what to show on the main page. I'll look into what other major websites display and design our own main page. 
