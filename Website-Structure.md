@@ -1,15 +1,16 @@
-site navigation: could have a sitemap that displays the core frameworks, explains the community rules.
+## Main page (Entrance to the website):
+  We are still thinking about what to show on the main page. I'll look into what other major websites display and design our own main page. 
 
-+--------------+
-Core framework:
+## site navigation / tour:
+* Should have a sitemap that displays the core components of the website.
+* A 2-min tour that takes user around the website, show the basics.
+* A comprehensive user book that explains the community rules.
 
-## wiki:
+# Core components
+## wiki: [[Wiki]]
+Some brief intro about wiki
+## Q&A&F (Questions; Answer; Forum):
 
-## Q&D&A&R (Questions; Discussion; Answer; Recommendation):
-
-* can post things other than a question, things you find inspiring, interesting, and wanted to share and discuss with other people: recommendation for reading; discussion of a recent publication;
-* Should be able to flag duplicated questions.
-  * can do it in three ways: (1) through community effort. (2) provide a relatedness search to show related question when users are about to ask one. (prevention) (3) using some learning methods to discover duplicates and remove after the question.
 
 
 ## Software database:
