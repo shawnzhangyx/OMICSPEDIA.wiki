@@ -28,4 +28,4 @@ Tags is the means to locate information that users are interested in. Wiki, post
 A transparent META panel that users can engage in monitoring and improving the website. 
 
 ## [[Miscellaneous]]
-Please leave any comments and thoughts you come up with here. 
+Please leave any comments and thoughts you come up with in whithin this section. 
