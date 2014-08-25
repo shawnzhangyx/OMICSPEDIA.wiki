@@ -20,7 +20,7 @@ A software database that catalogs existing OMICS programs.
 
 # Auxiliary components:
 ## [[User Profile]]: 
-Building up reputations is a major initiative for users to contribute to the community. 
+Building up reputations is a major initiative for users to contribute to the community. We can think of various means to reward top contributors, like giving travel awards that can reimburse for attending academic conferences. 
 
 ## [[Tags]]:
 Tags is the means to locate information that users are interested in. Wiki, posts and software are all annotated with tags. 
