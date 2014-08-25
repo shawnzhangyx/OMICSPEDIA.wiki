@@ -3,9 +3,11 @@ This a transparent panel that users can see the website stats and discuss about 
 ## Website stats:
 ### For [[wiki]]:
 * Number of wiki articles, their completeness, views, edits, e.t.c. 
+
 ### For [[Q&A&F]]:
 * Show some numbers in different time interval: week/month/season/year. 
 * visits; questions; answers; votes. 
+
 ### For [[Software Database]]:
 * Number of software, their votes, e.t.c. 
 
