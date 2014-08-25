@@ -1,5 +1,5 @@
 1. [[Introduction]]
 2. [[Website Structure]]
- 1.[[Wiki]]
- 2.[[Q&A]]
- 3.[[Userprofile]]
+ 1. [[Wiki]]
+ 2. [[Q&A]]
+ 3. [[User Profile]]
