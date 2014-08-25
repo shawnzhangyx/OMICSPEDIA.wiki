@@ -15,7 +15,7 @@ Community-maintained knowledge base that explains the basic concepts and workflo
 A standard Q&A application with some extension support for forum-style posts. Since discussions and recommendations for reading are very common and useful, I'm thinking of adding support for forum-style posts in parallel with Q&A. But we'll discuss that.  
 
 ## [[Software Database]]:
-A software database that catalogs existing programs that analyze OMICS data
+A software database that catalogs existing OMICS programs.
 
 # Auxiliary components:
 ## [[User Profile]]: 
