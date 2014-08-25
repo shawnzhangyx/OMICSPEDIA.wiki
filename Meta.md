@@ -5,6 +5,7 @@ This a transparent panel that users can see the website stats and discuss about 
 * Number of wiki articles, their completeness, views, edits, e.t.c. 
 * Wiki length distribution, average links to other wiki. 
 * Number of new wiki created. 
+
 ### For [[Q&A&F]]:
 * visits; questions; answers; votes. 
 * Show these numbers in different time interval: week/month/season/year. 
