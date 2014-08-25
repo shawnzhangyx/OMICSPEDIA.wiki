@@ -53,6 +53,8 @@ Anonymous user/session:
 ## Organization/ Group
 Users could form groups or organization. An organization could be a __lab/consortium/class/any-group...__
 Organization specific activities: 
+* Create organization level wiki. Example: class wiki; class syllabus; lab wiki; project wiki. 
+* Save organization level bookmarks you want to share with everyone in the group. 
 
 ## Miscellaneous 
 * Users could choose to post a question anonymously (somehow they want to keep it confidential, like sensitive data). (we'll discuss whether this will be a useful option)
