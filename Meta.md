@@ -17,6 +17,7 @@ This a transparent panel that users can see the website stats and discuss about 
 ## discussion panel:
 Every topic will begin with a main post that elaborate on the topic, followed by comments made by other users. 
 The topics could be: 
+
 1. Feature requests
 2. Suggest modifications/improvements to certain components
 3. Report bugs
