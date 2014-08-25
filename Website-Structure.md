@@ -18,7 +18,7 @@ A standard Q&A application with some extension support for forum-style posts. Si
 A software database that catalogs existing programs that analyze OMICS data
 
 # Auxiliary components:
-## [[User Profile]] and Organization: 
+## [[User Profile]]: 
 Building up reputations is a major initiative for users to contribute to the community. 
 
 ## [[Tags]]:
