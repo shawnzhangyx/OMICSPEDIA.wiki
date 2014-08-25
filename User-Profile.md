@@ -1,4 +1,4 @@
-# User profile (innitiative for users to contribute to the community):
+# User profile:
 
 ## social login and identity
 * Can support external login through ResearchGate, LinkedIn, __google__, etc.
