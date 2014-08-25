@@ -40,14 +40,6 @@ Major components:
 
 ## User profile (innitiative for users to contribute to the community):
 
-* Can support external login through ResearchGate, LinkedIn, etc. Users can also register with nicknames if they want privacy.
-* Account would accumulate points for asking questions, answering questions, writing wiki.
-* Can follow other people and see their posts (if they want their profile to be transparent.)
-* Users could choose to post a question anonymously (somehow they want to keep it confidential, like sensitive data).
-* Bounty System: users can put their points on questions that they'd like to get an answer.
-* Moderators: deal with disputes, spasms, duplicates, tag structures.
-* Users of different levels of points can have different privileges.
-
 ## Tag system:
 
 * automatic completion when users are typing a tag.
