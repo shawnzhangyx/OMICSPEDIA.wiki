@@ -18,6 +18,9 @@ A standard Q&A application with some extension support for forum-style posts. Si
 ## [[Software Database]]:
 A software database that catalogs existing OMICS programs.
 
+## [[Code Snippet Repository]]:
+Scripts that deal with simple common tasks, like assign peak to gene, convert gene IDs. 
+
 # Auxiliary components:
 ## [[User Profile]]: 
 Building up reputations is a major initiative for users to contribute to the community. We can think of various means to reward top contributors, like giving travel awards that can reimburse for attending academic conferences. 
