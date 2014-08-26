@@ -5,5 +5,5 @@
 * CKEditor?
 
 
-### Subscribe/RSS
+### Subscribe/RSS:
 User can subscribe to tags, posts. They will get e-mail update on the new posts on a certain time interval. 
