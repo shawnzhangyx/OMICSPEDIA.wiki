@@ -7,7 +7,7 @@
 ## site navigation / tour:
 * Should have a sitemap that displays the core components of the website.
 * A 2-min tour that takes user around the website, show the basics.
-* A comprehensive user book that explains the community rules.
+* A comprehensive user book that explains the [[community rules]].
 
 # Core components
 ## [[Wiki]]:
