@@ -3,6 +3,7 @@
  2. [[Wiki]]
  2. [[Q&A&F]]
  2. [[Software Database]]
+ 2. [[Code Snippet Repository]]
  2. [[User Profile]]
  2. [[Tags]]
  2. [[Meta]]
