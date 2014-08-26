@@ -8,3 +8,4 @@
  2. [[Tags]]
  2. [[Meta]]
 1. [[Miscellaneous]]
+1. [[community rules]]
