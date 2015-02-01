@@ -10,7 +10,7 @@ for beginners to learn the standard analysis work-flow for a certain task; for i
 
 1.  Reading a paper: literature is fragmented, some outdated (obsoleted), redundant (paper in the same field). You do a lot of reading, but gaining very little useful knowledge.
 2. Google: Works well only if you know what you are looking for. Something takes quite a bit of search until you find the right thing. And there is no guarantee that the material you read or watch (video tutorials) is the most current, comprehensive. 
-3. Forums like SeqAnswers and Biostars: It is a sort-of a fast food if put in the type of food. You have a question, get the answer and that's all. It is poorly structured . We need a structured wiki to navigate through for newbies, making it easier for beginner ( everyone has to pass through this phase) to get themselves familiarized with the field and dive deep with least "google" effort to look for appropriate material. 
+3. Forums like SeqAnswers and Biostars: It is question-oriented. You have a question, get the answer and that's all. It is poorly structured . We need a structured wiki to navigate through for newbies, making it easier for beginner ( everyone has to pass through this phase) to get themselves familiarized with the field and dive deep with least "google" effort to look for appropriate material. 
 
 ## How does this website help you: 
 
