@@ -1,4 +1,4 @@
-##### OMICSPEDIA demo: http://ones.ccmb.med.umich.edu/
+##### OMICSPEDIA demo: http://omicspedia.ucsd.edu/
 ##### OMICSPEDIA TO-DO-LIST: https://trello.com/b/PQKRldZP/omicspedia-to-do-list
 
 ## Main page (Entrance to the website):
